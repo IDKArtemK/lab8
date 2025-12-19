@@ -29,7 +29,7 @@ void main(void)
 		printf("\n");
 	}
 	
-	printf("\n Введите номер месяца");
+	printf("\n Г‚ГўГҐГ¤ГЁГІГҐ Г­Г®Г¬ГҐГ° Г¬ГҐГ±ГїГ¶Г ");
 	scanf_s("%i", &num);
 	
 	switch (num)
@@ -40,7 +40,7 @@ void main(void)
 		{
 			sum += mas[i][0];
 		}
-		printf("\nСр.Зарплата за январь: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  ГїГ­ГўГ Г°Гј: %.2f", sum / n);
 		break;
 	case 2:
 		sum = 0.0;
@@ -48,7 +48,7 @@ void main(void)
 		{
 			sum += mas[i][1];
 		}
-		printf("\nСр.Зарплата за февраль: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  ГґГҐГўГ°Г Г«Гј: %.2f", sum / n);
 		break;
 	case 3:
 		sum = 0.0;
@@ -56,7 +56,7 @@ void main(void)
 		{
 			sum += mas[i][2];
 		}
-		printf("\nСр.Зарплата за март: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г¬Г Г°ГІ: %.2f", sum / n);
 		break;
 	case 4:
 		sum = 0.0;
@@ -64,7 +64,7 @@ void main(void)
 		{
 			sum += mas[i][3];
 		}
-		printf("\nСр.Зарплата за апрель: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г ГЇГ°ГҐГ«Гј: %.2f", sum / n);
 		break;
 	case 5:
 		sum = 0.0;
@@ -72,7 +72,7 @@ void main(void)
 		{
 			sum += mas[i][4];
 		}
-		printf("\nСр.Зарплата за май: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г¬Г Г©: %.2f", sum / n);
 		break;
 	case 6:
 		sum = 0.0;
@@ -80,7 +80,7 @@ void main(void)
 		{
 			sum += mas[i][5];
 		}
-		printf("\nСр.Зарплата за июнь: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  ГЁГѕГ­Гј: %.2f", sum / n);
 		break;
 	case 7:
 		sum = 0.0;
@@ -88,7 +88,7 @@ void main(void)
 		{
 			sum += mas[i][6];
 		}
-		printf("\nСр.Зарплата за июль: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  ГЁГѕГ«Гј: %.2f", sum / n);
 		break;
 	case 8:
 		sum = 0.0;
@@ -96,7 +96,7 @@ void main(void)
 		{
 			sum += mas[i][7];
 		}
-		printf("\nСр.Зарплата за август: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г ГўГЈГіГ±ГІ: %.2f", sum / n);
 		break;
 	case 9:
 		sum = 0.0;
@@ -104,7 +104,7 @@ void main(void)
 		{
 			sum += mas[i][8];
 		}
-		printf("\nСр.Зарплата за сентябрь: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г±ГҐГ­ГІГїГЎГ°Гј: %.2f", sum / n);
 		break;
 	case 10:
 		sum = 0.0;
@@ -112,7 +112,7 @@ void main(void)
 		{
 			sum += mas[i][9];
 		}
-		printf("\nСр.Зарплата за октябрь: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г®ГЄГІГїГЎГ°Гј: %.2f", sum / n);
 		break;
 	case 11:
 		sum = 0.0;
@@ -120,7 +120,7 @@ void main(void)
 		{
 			sum += mas[i][10];
 		}
-		printf("\nСр.Зарплата за ноябрь: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г­Г®ГїГЎГ°Гј: %.2f", sum / n);
 		break;
 	case 12:
 		sum = 0.0;
@@ -128,10 +128,10 @@ void main(void)
 		{
 			sum += mas[i][11];
 		}
-		printf("\nСр.Зарплата за декабрь: %.2f", sum / n);
+		printf("\nГ‘Г°.Г‡Г Г°ГЇГ«Г ГІГ  Г§Г  Г¤ГҐГЄГ ГЎГ°Гј: %.2f", sum / n);
 		break;
 	default:
-		printf("\nНеверный номер месяца");
+		printf("\nГЌГҐГўГҐГ°Г­Г»Г© Г­Г®Г¬ГҐГ° Г¬ГҐГ±ГїГ¶Г ");
 		break;
 	}
 	_getch();
@@ -166,7 +166,7 @@ void main(void)
 		printf("\n");
 	}
 
-	printf("\nВведите номер столбца");
+	printf("\nГ‚ГўГҐГ¤ГЁГІГҐ Г­Г®Г¬ГҐГ° Г±ГІГ®Г«ГЎГ¶Г ");
 	scanf_s("%i", &num);
 	if (num <= m)
 	{
@@ -176,10 +176,10 @@ void main(void)
 			if (mas[i][num] >= mas[maxi][num])
 				maxi = i;
 		}
-		printf("\nМаксимальный элемент %i в строке:%i",mas[maxi][num],maxi+1);
+		printf("\nГЊГ ГЄГ±ГЁГ¬Г Г«ГјГ­Г»Г© ГЅГ«ГҐГ¬ГҐГ­ГІ %i Гў Г±ГІГ°Г®ГЄГҐ:%i",mas[maxi][num],maxi+1);
 	}
 	else
-		printf("\nНеверный номер столбца");
+		printf("\nГЌГҐГўГҐГ°Г­Г»Г© Г­Г®Г¬ГҐГ° Г±ГІГ®Г«ГЎГ¶Г ");
 	_getch();
 }
 */
@@ -202,7 +202,7 @@ void main(void)
 	int i, j, s=0;
 	double sum;
 
-	printf("\n Введите сумму");
+	printf("\n Г‚ГўГҐГ¤ГЁГІГҐ Г±ГіГ¬Г¬Гі");
 	scanf_s("%lf", &sum);
 
 	for (i = 0; i < n; i++)
@@ -226,12 +226,12 @@ void main(void)
 		}
 		
 	}
-	printf("\n Доход за сеньтябрь: %i", s);
+	printf("\n Г„Г®ГµГ®Г¤ Г§Г  Г±ГҐГ­ГјГІГїГЎГ°Гј: %i", s);
 	
 	if (s>sum)
-		printf("\n Доход за сеньтябрь превысил %.3lf", sum);
+		printf("\n Г„Г®ГµГ®Г¤ Г§Г  Г±ГҐГ­ГјГІГїГЎГ°Гј ГЇГ°ГҐГўГ»Г±ГЁГ« %.3lf", sum);
 	else
-		printf("\n Доход за сеньтябрь не превысил %.3lf", sum);
+		printf("\n Г„Г®ГµГ®Г¤ Г§Г  Г±ГҐГ­ГјГІГїГЎГ°Гј Г­ГҐ ГЇГ°ГҐГўГ»Г±ГЁГ« %.3lf", sum);
 
 	_getch();
 }
@@ -264,7 +264,7 @@ void main(void)
 		printf("\n");
 	}
 
-	printf("\nВведите номер столбца");
+	printf("\nГ‚ГўГҐГ¤ГЁГІГҐ Г­Г®Г¬ГҐГ° Г±ГІГ®Г«ГЎГ¶Г ");
 	scanf_s("%i", &num);
 	if (num <= m)
 	{
@@ -284,16 +284,17 @@ void main(void)
 		}
 		if (fl > 0)
 		{
-			printf("\nПоследовательность не упорядоченна");
-			printf("\nнарушающий элемент :%i", mas[i][num]);
-			printf("\nКоординаты: (%i;%i)", i, num);
+			printf("\nГЏГ®Г±Г«ГҐГ¤Г®ГўГ ГІГҐГ«ГјГ­Г®Г±ГІГј Г­ГҐ ГіГЇГ®Г°ГїГ¤Г®Г·ГҐГ­Г­Г ");
+			printf("\nГ­Г Г°ГіГёГ ГѕГ№ГЁГ© ГЅГ«ГҐГ¬ГҐГ­ГІ :%i", mas[i][num]);
+			printf("\nГЉГ®Г®Г°Г¤ГЁГ­Г ГІГ»: (%i;%i)", i, num);
 		}
 		else
-			printf("\nПоследовательность упорядоченна");
+			printf("\nГЏГ®Г±Г«ГҐГ¤Г®ГўГ ГІГҐГ«ГјГ­Г®Г±ГІГј ГіГЇГ®Г°ГїГ¤Г®Г·ГҐГ­Г­Г ");
 
 	}
 	else
-		printf("\nНеверный номер столбца");
+		printf("\nГЌГҐГўГҐГ°Г­Г»Г© Г­Г®Г¬ГҐГ° Г±ГІГ®Г«ГЎГ¶Г ");
 	_getch();
 }
 //TTJTJTJTJTJTJTJTJJT
+
