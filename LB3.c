@@ -1,4 +1,5 @@
 /*
+*/LAB8/*
 #include <stdio.h>
 #include <conio.h>
 #define _USE_MATH_DEFINES
